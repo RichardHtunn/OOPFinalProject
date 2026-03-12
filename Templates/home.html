@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Home - KFind.</title>
+<link rel="stylesheet" href="/Static/css/Style.css">
+<script type="text/javascript" src="/Static/js/main.js"></script>
+</head>
+
+<body>
+
+<nav id="mainNav">
+    <div class="nav-left">
+        <h2 class="logo">KFind.</h2>
+        <a href="Home.html">Home</a>
+        <a href="lost-items.html">Lost Items</a>
+        <a href="fount-items.html">Found Items</a>
+    </div>
+    <div class="nav-right">
+        <button class="btn-secondary" onclick="window.location.href='Login.html'">Login</button>
+    </div>
+</nav>
+
+<div class="home-content">
+
+<div class="search-header">
+    <h2>Search Lost Items</h2>
+
+    <div class="search-bar-container">
+        <input type="text" id="searchInput" placeholder="Search by item name or category...">
+        <button class="btn-primary" onclick="searchItems()">Search</button>
+    </div>
+</div>
+
+<div id="feed-section" class="feed-container">
+    <h3>Lost Something On Campus:</h3>
+
+    <div id="feedList">
+        <p>Let's Help You Find It, or Report found items in minutes. Connect with what matters</p>
+    </div>
+</div>
+
+</div>
+
+<button class="fab" onclick="openCreatePost()">+ Create a post</button>
+
+<!-- MODAL -->
+
+<div id="createPostModal" class="modal">
+
+<div class="modal-content">
+
+    <span class="close-btn" onclick="closeCreatePost()">×</span>
+
+    <iframe src="Create.html"></iframe>
+
+</div>
+```
+
+</div>
+
+<script src="main.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Create Post - KFind</title>
+<link rel="stylesheet" href="/Static/css/Style.css">
+<script type="text/javascript" src="/Static/js/main.js"></script>
+</head>
+
+<body class="fb-post-body">
+
+<div class="fb-post-container">
+
+<div class="fb-post-header">
+    <h3>Create Post</h3>
+    <span class="fb-close" onclick="parent.closeCreatePost()"></span>
+</div>
+
+<div class="fb-post-content">
+
+    <div class="fb-left">
+
+        <label class="form-label">Report Type</label>
+        <select id="postType">
+            <option value="" disabled selected>Select Type...</option>
+            <option value="Lost">Lost Item</option>
+            <option value="Found">Found Item</option>
+        </select>
+
+        <label class="form-label">Item Name</label>
+        <input type="text" id="postName" placeholder="e.g., MacBook Charger">
+
+        <label class="form-label">Location</label>
+        <input type="text" id="postLocation" placeholder="Where was it lost/found?">
+
+        <label class="form-label">Date</label>
+        <input type="date" id="postDate">
+
+        <label class="form-label">Description (Optional)</label>
+        <textarea id="postDesc" rows="4" placeholder="Describe the item..."></textarea>
+
+        <div class="fb-buttons">
+            <button class="btn-primary" onclick="submitStandalonePost()">Post</button>
+            <button class="btn-secondary" onclick="parent.closeCreatePost()">Cancel</button>
+        </div>
+
+    </div>
+
+    <div class="fb-right">
+
+        <label class="form-label">Upload Image</label>
+
+        <div class="upload-area" onclick="document.getElementById('postPicture').click()">
+
+            <input type="file" id="postPicture" accept="image/*" onchange="previewImage(event)">
+
+            <div id="uploadPlaceholder">
+                <p>📷</p>
+                <p>Click to upload photo</p>
+            </div>
+
+            <img id="previewImage">
+
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+
+<script src="main.js"></script>
+
+</body>
+</html>
